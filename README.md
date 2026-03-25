@@ -19,5 +19,4 @@ Because your data is stored locally, its security is managed by your iOS device'
 FeedMe app is a high-performance logging tool and is provided for informational purposes only. It is not a medical device and is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of a pediatrician or qualified health provider with any questions regarding a medical condition.
 
 ### 5. Contact Information
-For questions regarding this Privacy Policy or the app's data practices, please contact:
-* **hello.feedmeapp@gmail.com:** 
+For questions regarding this Privacy Policy or the app's data practices, please contact: **hello.feedmeapp@gmail.com**. 
